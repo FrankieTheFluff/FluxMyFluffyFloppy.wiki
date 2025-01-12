@@ -1,6 +1,6 @@
 # FluxMyFluffyFloppy
 
-FluxMyFluffyFloppy is a Microsoft(r) Windows(r) GUI for Greseaweazle Host Tools (c) Keir Fraser
+FluxMyFluffyFloppy is a Microsoft(r) Windows(r) GUI for the "Greseaweazle Host Tools"
 
 
 FREEWARE / OpenSource
