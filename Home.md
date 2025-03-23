@@ -10,7 +10,8 @@ GNU General Public License v2.0
 (c) 2021-2025 FrankieTheFluff
 
 
-![20250112_FMFF521](https://github.com/user-attachments/assets/3e8a767b-c851-46ba-9545-646c81fd6f1b)
--
+![20250320_FMFF524](https://github.com/user-attachments/assets/4dd081f5-4b8e-4b0c-8a85-bc24c3b002d9)
+
+
 Visit also the Greaseweazle project:
 https://github.com/keirf/greaseweazle/wiki
